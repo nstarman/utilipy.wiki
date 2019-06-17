@@ -1,13 +1,14 @@
-- Create documentation for starky code 
+- Create documentation for starky code
+    - NOTE: for doccing we want a docs dir per module so each module will be structured as -> src + docs + deps note we want to keep it in such a way such that we can have multiple langs if needed (sphinx for pyhton
     - Logging
         - how to make functions compitable with logging
         - Logging docs
         - Examples 
     - Templates
-    - I  
+    - Imports (maybe after modification to ipython)  
     - StarkPlot
-
-- Figure out docs (maybe with doxygen)
+    - Data_utils 
 - Githubpages decide seprate branch vs inside /docs (need some googling to decide)
-
+- Modify utils to take a multi d array as wella as list of arrays 
+- Figure out docs (maybe with doxygen)
 
