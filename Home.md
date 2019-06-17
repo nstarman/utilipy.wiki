@@ -1,3 +1,3 @@
 Welcome to the astroPHD wiki!
 
-Todo List
+[[Todo List | todo]]
