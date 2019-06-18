@@ -11,4 +11,4 @@
 - Githubpages decide seprate branch vs inside /docs (need some googling to decide)
 - Modify utils to take a multi d array as wella as list of arrays 
 - Figure out docs (maybe with doxygen)
-
+- imporve git bash script and maybe add more useful bash 
