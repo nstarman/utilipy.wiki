@@ -1,1 +1,1 @@
-[docs | docs/ABOUT.txt]
+[docs](https://github.com/nstarman/astroPHD/blob/master/docs/ABOUT.txt)
