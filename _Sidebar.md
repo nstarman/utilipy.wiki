@@ -1,1 +1,1 @@
-[docs](https://github.com/nstarman/astroPHD/blob/master/docs/ABOUT.txt)
+[docs](https://astrophd.readthedocs.io/en/latest/)
