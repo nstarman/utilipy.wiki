@@ -2,6 +2,18 @@ Welcome to the wiki! This wiki is less about `astroPHD` so much as a place to do
 
 - - -
 
+## General
+
+
+## Science <a name="science"></a>
+
+
+## Coding
+These days, it's hard to distinguish science and software. This section is about pure code. For anything "sciency", like installing science-related software, see [above](#science)
+
+- [[Software List | Software List]]
+- [[Plotting Tips and Tricks | Plotting Tips and Tricks]]
+- [[Your Shell and You | Your Shell and You ]], by Demitri Muna
 
 
 
