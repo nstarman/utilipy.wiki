@@ -16,7 +16,19 @@ numpy, scipy, matplotlib, ipython, sympy, pandas, tqdm, plotly
 - [cupy](https://cupy.chainer.org), CUDA-accelerated numpy
 
 
+## Jupyter
+
+- [nbdime](https://nbdime.readthedocs.io/en/latest/)
+     tools for diffing and merging Jupyter notebooks
+     can also override git's default diffing and merging behavior
+     ```bash
+     nbdime config-git --enable --global
+     ```
+
+
+- - -
 
 # Miscellaneous Software
 - [Dash](https://kapeli.com/dash) for documentation reference
 
+- [Searchlink](https://brettterpstra.com/projects/searchlink/)
