@@ -1,8 +1,10 @@
-Welcome to the astroPHD wiki!
+Welcome to the wiki! This wiki is less about `astroPHD` so much as a place to document useful code snippets, astrophysics tools, and other useful miscellany.
 
-[[How do I log? | Logging]]
+- - -
 
 
-If you want to contribute, check out:
 
-[[Todo List | todo]]
+
+- - -
+
+If you want to contribute, check out [[TODO | todo]]
