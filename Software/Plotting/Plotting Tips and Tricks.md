@@ -21,6 +21,17 @@
 
 <br><br>
 
+# Links
+
+[https://python-graph-gallery.com](https://python-graph-gallery.com)
+
+<br><br>
+
+- - -
+- - -
+
+<br><br>
+
 <a id="starkplot"></a>
 # Starkplot
 See the [starkplot documentation](https://github.com/nstarman/starkplot).
@@ -88,7 +99,7 @@ As example from [scipy](https://docs.scipy.org/doc/scipy/reference/generated/sci
 >#     plt.plot(points[simplex, 0], points[simplex, 1], 'k-')
 >```
 >
->![](resources/plotting_tips_and_tricks/hulls/scipy-spatial-ConvexHull-1_00_00.png 'https://docs.scipy.org/doc/scipy/reference/generated/scipy.spatial.ConvexHull.html')
+>![](_resources/hulls/scipy-spatial-ConvexHull-1_00_00.png 'https://docs.scipy.org/doc/scipy/reference/generated/scipy.spatial.ConvexHull.html')
 
 If the data is "convex" then this works well.
 If the data has any "concavities", then a convex hull will skip over them. For instance, the upper right corner of the above plot doesn't really capture the shape. For this we move onto Concave Hulls...
@@ -100,7 +111,7 @@ Unfortunately, there is no unique solution to the concave hull problem.
 Some solution codes:
 
 - alphashape library ([link](https://pypi.org/project/alphashape/))
-- towardsdatascience article ([link](resources/plotting_tips_and_tricks/hulls/The%20Concave%20Hull%20-%20Towards%20Data%20Science.webarchive))
+- towardsdatascience article ([link](_resources/hulls/The%20Concave%20Hull%20-%20Towards%20Data%20Science.webarchive))
     + original [link](https://towardsdatascience.com/the-concave-hull-c649795c0f0f)
     + [link](https://github.com/joaofig/uk-accidents/blob/master/geomath/hulls.py) to code
 - random [notebook](https://github.com/dwyerk/boundaries/blob/master/concave_hulls.ipynb)
@@ -124,8 +135,63 @@ Some solution codes:
 >
 >```
 >
->![](resources/plotting_tips_and_tricks/hulls/sjuYo.png)
+>![](_resources/hulls/sjuYo.png)
 
+<br>
+
+## Density Plots
+
+### 2D
+
+#### From overlapping scatterplot to 2D density
+
+```python
+# Libraries
+import numpy as np
+import matplotlib.pyplot as plt
+from scipy.stats import kde
+
+# Create data: 200 points
+data = np.random.multivariate_normal([0, 0], [[1, 0.5], [0.5, 3]], 200)
+x, y = data.T
+ 
+# Create a figure with 6 plot areas
+fig, axes = plt.subplots(ncols=6, nrows=1, figsize=(21, 5))
+ 
+# Everything sarts with a Scatterplot
+axes[0].set_title('Scatterplot')
+axes[0].plot(x, y, 'ko')
+# As you can see there is a lot of overplottin here!
+ 
+# Thus we can cut the plotting window in several hexbins
+nbins = 20
+axes[1].set_title('Hexbin')
+axes[1].hexbin(x, y, gridsize=nbins, cmap=plt.cm.BuGn_r)
+ 
+# 2D Histogram
+axes[2].set_title('2D Histogram')
+axes[2].hist2d(x, y, bins=nbins, cmap=plt.cm.BuGn_r)
+ 
+# Evaluate a gaussian kde on a regular grid of nbins x nbins over data extents
+k = kde.gaussian_kde(data.T)
+xi, yi = np.mgrid[x.min():x.max():nbins*1j, y.min():y.max():nbins*1j]
+zi = k(np.vstack([xi.flatten(), yi.flatten()]))
+ 
+# plot a density
+axes[3].set_title('Calculate Gaussian KDE')
+axes[3].pcolormesh(xi, yi, zi.reshape(xi.shape), cmap=plt.cm.BuGn_r)
+ 
+# add shading
+axes[4].set_title('2D Density with shading')
+axes[4].pcolormesh(xi, yi, zi.reshape(xi.shape), shading='gouraud', cmap=plt.cm.BuGn_r)
+ 
+# contour
+axes[5].set_title('Contour')
+axes[5].pcolormesh(xi, yi, zi.reshape(xi.shape), shading='gouraud', cmap=plt.cm.BuGn_r)
+axes[5].contour(xi, yi, zi.reshape(xi.shape) )
+```
+
+![](_resources/density/2d/overlapping-scatterplot-to-2D-density.png)
 
 
 <br><br>

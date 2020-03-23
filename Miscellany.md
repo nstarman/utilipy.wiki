@@ -13,6 +13,11 @@ Underlining:
 <div style="text-decoration: underline">underlined text</div>
 ```
 
+## Symbolic Links
+
+```bash
+ln -s /path/to/original /path/to/link
+```
 
 ## Open Jupyter Files On Click
 
@@ -72,4 +77,7 @@ Black - deterministic python formatter
 
 https://pypi.org/project/vulture/
 
+- - -
 
+# Markdown to RST
+```pandoc --from=markdown --to=rst --output=README.rst README.md```
