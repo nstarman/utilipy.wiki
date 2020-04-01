@@ -1,6 +1,6 @@
 # Logging
 
-Logging can be hacked together when constructing a simple script: throw in a couple print statements, maybe save the output to a file, call it a day. However, as soon as the codebase becomes more complicated, espcially with functions spanning multiple files, logging becomes simultaneously essential and challenging. That's why `astroPHD` offers easy-to-use and powerful logging functions which can easily be incorporated into functions and scripts. Making a legible logfile should be simple. Now it is. 
+Logging can be hacked together when constructing a simple script: throw in a couple print statements, maybe save the output to a file, call it a day. However, as soon as the codebase becomes more complicated, espcially with functions spanning multiple files, logging becomes simultaneously essential and challenging. That's why `utilipy` offers easy-to-use and powerful logging functions which can easily be incorporated into functions and scripts. Making a legible logfile should be simple. Now it is. 
 
 <br>
 
@@ -8,13 +8,13 @@ Logging can be hacked together when constructing a simple script: throw in a cou
 
 Adding logging to a script is simple. First we will instantiate a logfile. Then, while doing stuff in the script, we will periodically report on what is going on. The best part is that the loggers can both print and save the output to a file. Now we can have a real-time account and a keepsake for posterity.
 
-This is an example python script using `astroPHD's` logging functions.
+This is an example python script using `utilipy's` logging functions.
 
 ```python
 ##########################################################################
 # IMPORTS
 
-from astroPHD import LogFile  # import the standard logging 
+from utilipy import LogFile  # import the standard logging 
 ... # other imports
 
 ##########################################################################
@@ -73,7 +73,7 @@ For simple scripts like this one, the same result can be accomplished with print
 ##########################################################################
 # IMPORTS
 
-from astroPHD import LogFile  # import the standard logging 
+from utilipy import LogFile  # import the standard logging 
 ... # other imports
 
 ##########################################################################
@@ -138,7 +138,7 @@ Here is an example script implementing `LogFile`.
 ```python
 ##########################################################################
 # IMPORTS
-from astroPHD import LogFile  # import the standard logging function
+from utilipy import LogFile  # import the standard logging function
 from .function_file import function
 
 ##########################################################################

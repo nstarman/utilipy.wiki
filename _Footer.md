@@ -1,3 +1,3 @@
 ***
-<code>astroPHD</code> wiki  
-code documentation at [readthedocs](https://astrophd.readthedocs.io/ "readthedocs").
+<code>utilipy</code> wiki  
+code documentation at [readthedocs](https://utilipy.readthedocs.io/ "readthedocs").

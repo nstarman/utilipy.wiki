@@ -1,8 +1,8 @@
-# Starter pack for astronomy professionals
+# Starter pack for astro professionals
 
 Adapted from document made by: Anke van Dyk, Jason Poh, Katharina Lutz
 
-Welcome to the journey of astronomy research! In this document you will find all sorts of nuggets to help you get set up with the right tools in order for you do your amazing research.
+Welcome to the journey of astro research! In this document you will find all sorts of nuggets to help you get set up with the right tools in order for you do your amazing research.
 
 
 
@@ -12,7 +12,7 @@ Welcome to the journey of astronomy research! In this document you will find all
     *   [How to write your PhD thesis](https://www.sciencemag.org/careers/2018/04/how-write-your-phd-thesis)
     *   [The PhD grind](http://pgbovine.net/PhD-memoir.htm) (free ebook)
     *   [Richard Hamming: You and Your Research](https://www.cs.virginia.edu/~robins/YouAndYourResearch.html) (talk)
-2. Common astronomy software and tools
+2. Common astro software and tools
 *   [Astronomy Source Code Library](http://ascl.net) for citing the source code that you use
 *   [Guide to Astrophysical software](https://astrobites.org/guides/guide-to-astrophysical-software/)
 *   [The Unix Shell: Summary of Basic Commands](https://swcarpentry.github.io/shell-novice/reference/)
@@ -38,7 +38,7 @@ Welcome to the journey of astronomy research! In this document you will find all
     *   [Matplotlib](https://matplotlib.org/) - plotting software
     *   [Plotly](https://plot.ly/python/) - cooler plotting software 
     *   [Glue](http://glueviz.org) - multi-dimensional linked-data exploration
-*   [Astropy](https://www.astropy.org/) - collection of packages for astronomy-specific computation.
+*   [Astropy](https://www.astropy.org/) - collection of packages for astro-specific computation.
 *   [Scikit-learn ](https://scikit-learn.org/stable/index.html)- Machine learning package
 *   [astroML](https://www.astroml.org) - Python Datamining for Astronomy
 *   [pymc3](https://docs.pymc.io/) - Markov Chain Monte Carlo package

@@ -1,1 +1,1 @@
-[docs](https://astrophd.readthedocs.io/en/latest/)
+[docs](https://utilipy.readthedocs.io/en/latest/)

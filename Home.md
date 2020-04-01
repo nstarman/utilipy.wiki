@@ -1,4 +1,4 @@
-Welcome to the wiki! This wiki is less about `astroPHD` so much as a place to document useful code snippets, astrophysics tools, and other useful miscellany.
+Welcome to the wiki! This wiki is less about `utilipy` so much as a place to document useful code snippets, astrophysics tools, and other useful miscellany.
 
 - - -
 
